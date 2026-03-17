@@ -1,0 +1,20 @@
+[
+  { "id": 1,  "brand": "Lada",       "model": "Granta",        "class": "economy",  "price": 8000,   "speed": 170, "power": 87  },
+  { "id": 2,  "brand": "Kia",        "model": "Rio",           "class": "economy",  "price": 12000,  "speed": 185, "power": 123 },
+  { "id": 3,  "brand": "Hyundai",    "model": "Solaris",       "class": "economy",  "price": 13000,  "speed": 190, "power": 123 },
+  { "id": 4,  "brand": "Volkswagen", "model": "Polo",          "class": "economy",  "price": 14000,  "speed": 187, "power": 110 },
+  { "id": 5,  "brand": "Skoda",      "model": "Octavia",       "class": "middle",   "price": 22000,  "speed": 210, "power": 150 },
+  { "id": 6,  "brand": "Toyota",     "model": "Camry",         "class": "middle",   "price": 28000,  "speed": 210, "power": 200 },
+  { "id": 7,  "brand": "Mazda",      "model": "6",             "class": "middle",   "price": 26000,  "speed": 213, "power": 165 },
+  { "id": 8,  "brand": "Honda",      "model": "Accord",        "class": "middle",   "price": 27000,  "speed": 210, "power": 192 },
+  { "id": 9,  "brand": "Ford",       "model": "Mustang",       "class": "sport",    "price": 45000,  "speed": 250, "power": 310 },
+  { "id": 10, "brand": "Chevrolet",  "model": "Camaro",        "class": "sport",    "price": 48000,  "speed": 250, "power": 335 },
+  { "id": 11, "brand": "Nissan",     "model": "370Z",          "class": "sport",    "price": 42000,  "speed": 250, "power": 332 },
+  { "id": 12, "brand": "Subaru",     "model": "WRX STI",       "class": "sport",    "price": 40000,  "speed": 255, "power": 310 },
+  { "id": 13, "brand": "BMW",        "model": "M5",            "class": "premium",  "price": 85000,  "speed": 305, "power": 600 },
+  { "id": 14, "brand": "Mercedes",   "model": "AMG GT",        "class": "premium",  "price": 95000,  "speed": 310, "power": 585 },
+  { "id": 15, "brand": "Audi",       "model": "RS7",           "class": "premium",  "price": 90000,  "speed": 305, "power": 591 },
+  { "id": 16, "brand": "Porsche",    "model": "911 Turbo S",   "class": "premium",  "price": 120000, "speed": 330, "power": 650 },
+  { "id": 17, "brand": "Lamborghini","model": "Huracan",       "class": "premium",  "price": 200000, "speed": 325, "power": 640 },
+  { "id": 18, "brand": "Ferrari",    "model": "F8 Tributo",    "class": "premium",  "price": 250000, "speed": 340, "power": 720 }
+]

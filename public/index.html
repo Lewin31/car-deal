@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Car Dealer Sim</title>
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body class="login-page">
+  <div class="login-bg">
+    <div class="login-card">
+      <div class="login-logo">
+        <div class="logo-icon">🏎️</div>
+        <h1>Car Dealer Sim</h1>
+        <p>Собирай коллекцию. Тюнингуй. Торгуй.</p>
+      </div>
+      <form id="login-form">
+        <div class="input-group">
+          <input type="text" id="username" placeholder="Твой никнейм" minlength="2" maxlength="20" required autocomplete="off">
+        </div>
+        <button type="submit" class="btn-glow">Начать игру</button>
+      </form>
+      <p id="login-error" class="error"></p>
+      <div class="login-features">
+        <div class="feature"><span>🚗</span> 18 авто</div>
+        <div class="feature"><span>🔧</span> Тюнинг</div>
+        <div class="feature"><span>💰</span> Трейды</div>
+      </div>
+    </div>
+  </div>
+  <script>
+    document.getElementById('login-form').addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const btn = e.target.querySelector('button');
+      const username = document.getElementById('username').value.trim();
+      const errEl = document.getElementById('login-error');
+      errEl.textContent = '';
+      btn.disabled = true;
+      btn.textContent = 'Загрузка...';
+      try {
+        const res = await fetch('/api/login', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ username })
+        });
+        const data = await res.json();
+        if (!res.ok) { errEl.textContent = data.error; btn.disabled = false; btn.textContent = 'Начать игру'; return; }
+        sessionStorage.setItem('player', JSON.stringify(data));
+        window.location.href = '/game.html';
+      } catch { errEl.textContent = 'Ошибка соединения'; btn.disabled = false; btn.textContent = 'Начать игру'; }
+    });
+  </script>
+</body>
+</html>
